@@ -1,0 +1,11 @@
+{
+  "trades": [
+    {
+      "date": "2026-06-14",
+      "pair": "MNTUSDT",
+      "result": "WIN",
+      "pnl_percent": 8.0,
+      "logged_at": "2026-06-14T13:51:51"
+    }
+  ]
+}
